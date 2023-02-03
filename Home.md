@@ -23,7 +23,7 @@
 <td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ISFJ</strong></div></td>
 <td align="center"><img width="200" height="200" src="" alt="image"><div><strong>INFP</strong></div></td>
 <td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F15321731-8e6a-4b86-8bbb-46f57944d038%2Fimage.jpg?table=block&id=bd20dc8e-69f3-41a2-a597-964444ed7a9a&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=2000&userId=&cache=v2" alt="image"><div><strong>ESTP</strong></div></td>
-<td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ENFP</strong></div></td>
+<td align="center"><img width="200" height="200" src="![KakaoTalk_20221126_214717474.jpg](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/dae697a0-c669-4c03-898e-3826b1b7f611/KakaoTalk_20221126_214717474.jpg)" alt="image"><div><strong>ENFP</strong></div></td>
 </tr>
 </tbody>
 </table>
