@@ -33,7 +33,3 @@
 - [Sprint3]()
 
 </details>
-
-## Ground Rule
-
-- [코딩 컨벤션]
