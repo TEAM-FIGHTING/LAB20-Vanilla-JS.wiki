@@ -18,10 +18,10 @@
 </thead>
 <tbody>
 <tr>
-<td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ISFP</strong></div></td>
-<td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ENFP</strong></div></td>
-<td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ISFJ</strong></div></td>
-<td align="center"><img width="200" height="200" src="" alt="image"><div><strong>INFP</strong></div></td>
+<td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff89e2e77-3772-4a9c-8bf1-932ddab39c5d%2F20221029_190116.jpg?table=block&id=856825ae-5a78-4c96-8706-c2fa4118dcbf&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=770&userId=&cache=v2" alt="image"><div><strong>ISFP</strong></div></td>
+<td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F70d54a4f-5f1e-42c4-9e78-7364c1bba85c%2FUntitled.png?table=block&id=3e38898f-f50b-4a34-bc0d-baae38e49bfb&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1920&userId=&cache=v2" alt="image"><div><strong>ENFP</strong></div></td>
+<td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fae0bd452-96f3-409c-9bb7-63bc75aa5a4d%2Fprofile.jpg?table=block&id=b856bba1-b0a9-4991-95d9-dddb914968f0&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1920&userId=&cache=v2" alt="image"><div><strong>ISFJ</strong></div></td>
+<td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F12b093ec-d0a3-4adb-8cc5-e192ef278a02%2F%25EC%259E%2590%25EA%25B8%25B0%25EC%2586%258C%25EA%25B0%259C_%25EC%2582%25AC%25EC%25A7%2584.jpg?table=block&id=ad616c1f-0ff2-40f3-b182-86a3687b7153&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1920&userId=&cache=v2" alt="image"><div><strong>INFP</strong></div></td>
 <td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F15321731-8e6a-4b86-8bbb-46f57944d038%2Fimage.jpg?table=block&id=bd20dc8e-69f3-41a2-a597-964444ed7a9a&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=2000&userId=&cache=v2" alt="image"><div><strong>ESTP</strong></div></td>
 <td align="center" ><img width="180" height="200" src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdae697a0-c669-4c03-898e-3826b1b7f611%2FKakaoTalk_20221126_214717474.jpg?table=block&id=10bd5ade-9f6b-4280-a528-eefa2379a9c9&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1060&userId=1fa05ac3-3fbe-41d2-b5f4-67f699dfe5fc&cache=v2"><div><strong>ENFP</strong></div></td>
 </tr>
