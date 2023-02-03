@@ -20,7 +20,7 @@
 <details>
 <summary> 🧐 주간 스프린트 회의</summary>
 
-- [Sprint1]()
+- [Sprint1](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/Sprint1)
 - [Sprint2]()
 
 </details>
