@@ -72,7 +72,7 @@
 
 |Sprint1|Sprint2|Sprint3|
 |---|---|---|
-|1월 27일 ~ 2월 1일|2월 2일 ~ 5일|2월 6일 ~ 8일|
+|[1월 27일 ~ 2월 1일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/Sprint1)|2월 2일 ~ 5일|2월 6일 ~ 8일|
 
 ## 주간 스프린트 회고
 
