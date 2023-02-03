@@ -13,7 +13,7 @@
 <th>문진기🤔</th>
 <th>박세명😥</th>
 <th>이예솔🦕</th>
-<th>이현석</th>
+<th>이현석😁</th>
 </tr>
 </thead>
 <tbody>
