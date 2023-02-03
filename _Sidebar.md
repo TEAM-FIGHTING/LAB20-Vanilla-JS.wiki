@@ -2,7 +2,7 @@
 
 ## [Product Backlog](https://github.com/orgs/TEAM-FIGHTING/projects/3)
 
-### [Vanilla Project](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/Vanilla-Project)
+### [Vanilla Project](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS)
 ## Progress
 
 <details>
