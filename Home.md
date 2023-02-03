@@ -23,7 +23,7 @@
 <td align="center"><img width="200" height="200" src="" alt="image"><div><strong>ISFJ</strong></div></td>
 <td align="center"><img width="200" height="200" src="" alt="image"><div><strong>INFP</strong></div></td>
 <td align="center"><img width="200" height="200" src="https://likelion.notion.site/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F15321731-8e6a-4b86-8bbb-46f57944d038%2Fimage.jpg?table=block&id=bd20dc8e-69f3-41a2-a597-964444ed7a9a&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=2000&userId=&cache=v2" alt="image"><div><strong>ESTP</strong></div></td>
-<td align="center" ><img width="200" height="200" src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdae697a0-c669-4c03-898e-3826b1b7f611%2FKakaoTalk_20221126_214717474.jpg?table=block&id=10bd5ade-9f6b-4280-a528-eefa2379a9c9&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1060&userId=1fa05ac3-3fbe-41d2-b5f4-67f699dfe5fc&cache=v2"><div><strong>ENFP</strong></div></td>
+<td align="center" ><img width="180" height="200" src="https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdae697a0-c669-4c03-898e-3826b1b7f611%2FKakaoTalk_20221126_214717474.jpg?table=block&id=10bd5ade-9f6b-4280-a528-eefa2379a9c9&spaceId=c69962b0-3951-485b-b10a-5bb29576bba8&width=1060&userId=1fa05ac3-3fbe-41d2-b5f4-67f699dfe5fc&cache=v2"><div><strong>ENFP</strong></div></td>
 </tr>
 </tbody>
 </table>
