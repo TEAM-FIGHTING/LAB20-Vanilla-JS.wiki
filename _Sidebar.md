@@ -32,6 +32,5 @@
 
 - [Sprint1](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%EC%A3%BC%EA%B0%84-Sprint1-%ED%9A%8C%EA%B3%A0)
 - [Sprint2]()
-- [Sprint3]()
 
 </details>
