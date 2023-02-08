@@ -78,4 +78,4 @@
 
 |Sprint1|Sprint2|
 |---|---|
-|[1월 27일 ~ 2월 2일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%EC%A3%BC%EA%B0%84-Sprint1-%ED%9A%8C%EA%B3%A0)|2월 3일 ~ 8일|
+|[1월 27일 ~ 2월 2일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%EC%A3%BC%EA%B0%84-Sprint1-%ED%9A%8C%EA%B3%A0)|[2월 3일 ~ 8일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/Sprint2-%ED%9A%8C%EA%B3%A0)|
