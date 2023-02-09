@@ -61,7 +61,7 @@
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||[1](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-01%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC%5D)|[2](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-02%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC%5D)|[3](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-03%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC%5D)|4|
-|5|[6](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-06%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC%5D)|[7](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-07%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D)|8|9|10|11|
+|5|[6](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-06%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC%5D)|[7](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-07%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D)|[8](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-8%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC%5D)|9|10|11|
 |12|13|14|15|16|17|18|
 |19|20|21|22|23|24|25|
 |26|27|28|||
