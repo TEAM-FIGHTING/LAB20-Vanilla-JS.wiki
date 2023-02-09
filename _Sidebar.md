@@ -17,6 +17,7 @@
 - [2023년 2월 3일 금요일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-03%EC%9D%BC-%EA%B8%88%EC%9A%94%EC%9D%BC%5D)
 - [2023년 2월 6일 월요일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-06%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC%5D)
 - [2023년 2월 7일 화요일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-07%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC%5D)
+- [2023년 2월 8일 수요일](https://github.com/TEAM-FIGHTING/LAB20-Vanilla-JS/wiki/%5B2023%EB%85%84-2%EC%9B%94-8%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC%5D)
 </details>
 
 <details>
